@@ -23,6 +23,7 @@
 
     <script src="js/swiper.js" defer></script>
     <script src="js/tabMenu.js" defer></script>
+    <script src="js/modal.js" defer></script>
   </head>
   <body>
     <div class="wrap">
@@ -50,6 +51,7 @@
 
       <!-- 메인 영역 -->
       <main class="main">
+        <!-- 메인 비주얼 영역 -->
         <section id="home" class="hero-section">
           <div class="section-inner">
             <!-- swiper -->
@@ -65,6 +67,7 @@
             </div>
           </div>
         </section>
+        <!-- 프로젝트 영역 -->
         <section id="project" class="project-section">
           <div class="section-inner">
             <div class="section-title">
@@ -85,7 +88,10 @@
                         <a href="#">
                           <div class="card">
                             <figure>
-                              <img src="" alt="썸네일 제목" />
+                              <img
+                                src="https://picsum.photos/350/480?random=1"
+                                alt="썸네일 제목"
+                              />
                             </figure>
                             <div class="info">
                               <div class="card-title">
@@ -103,7 +109,10 @@
                         <a href="#">
                           <div class="card">
                             <figure>
-                              <img src="" alt="썸네일 제목" />
+                              <img
+                                src="https://picsum.photos/350/480?random=2"
+                                alt="썸네일 제목"
+                              />
                             </figure>
                             <div class="info">
                               <div class="card-title">
@@ -121,7 +130,10 @@
                         <a href="#">
                           <div class="card">
                             <figure>
-                              <img src="" alt="썸네일 제목" />
+                              <img
+                                src="https://picsum.photos/350/480?random=3"
+                                alt="썸네일 제목"
+                              />
                             </figure>
                             <div class="info">
                               <div class="card-title">
@@ -139,7 +151,10 @@
                         <a href="#">
                           <div class="card">
                             <figure>
-                              <img src="" alt="썸네일 제목" />
+                              <img
+                                src="https://picsum.photos/350/480?random=4"
+                                alt="썸네일 제목"
+                              />
                             </figure>
                             <div class="info">
                               <div class="card-title">
@@ -238,10 +253,11 @@
             </div>
           </div>
         </section>
+        <!-- 프로그램 영역 -->
         <section id="program" class="program-section">
           <div class="section-inner">
             <div class="section-title">
-              <span class="sub-tilte">프로그램</span>
+              <span class="sub-title">프로그램</span>
               <h2 class="title">프로그램 섹션 타이틀입니다.</h2>
               <a href="#" class="more">
                 <span>더보기</span>
@@ -249,14 +265,15 @@
               </a>
             </div>
             <figure class="typhograpy">
-              <img src="" alt="타이포그래피" />
+              <!-- <img src="" alt="타이포그래피" /> -->
             </figure>
           </div>
         </section>
+        <!-- 작업 영역 -->
         <section id="work" class="work-section">
           <div class="section-inner">
             <div class="section-title">
-              <span class="sub-tilte">작품리스트</span>
+              <span class="sub-title">작품리스트</span>
               <h2 class="title">작품리스트 섹션 타이틀입니다.</h2>
               <a href="#" class="more">
                 <span>더보기</span>
@@ -264,10 +281,27 @@
               </a>
             </div>
             <div class="img-carousel">
-              <!-- <img src="" alt=""> -->
+              <div class="img-card-wrap">
+                <div class="img-card">A</div>
+                <div class="img-card">B</div>
+                <div class="img-card">C</div>
+              </div>
+              <!-- 애니메이션 반복을 위한 복사 -->
+              <div class="img-card-wrap">
+                <div class="img-card">A</div>
+                <div class="img-card">B</div>
+                <div class="img-card">C</div>
+              </div>
+              <!-- 애니메이션 반복을 위한 복사 -->
+              <div class="img-card-wrap">
+                <div class="img-card">A</div>
+                <div class="img-card">B</div>
+                <div class="img-card">C</div>
+              </div>
             </div>
           </div>
         </section>
+        <!-- 연락 영역 -->
         <section id="contact" class="contact-section">
           <div class="section-inner">
             <div class="section-title">
@@ -323,6 +357,15 @@
           </div>
         </div>
       </footer>
+    </div>
+
+    <div id="modal">
+      <div class="modal-inner">
+        <p>
+          본 사이트는 스터디 목적으로 제작되었습니다. 문제 발생시 연락 주시면
+          조치하겠습니다.
+        </p>
+      </div>
     </div>
   </body>
 </html>
